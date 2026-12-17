@@ -1,0 +1,131 @@
+{
+  "version": 2,
+  "profiles": [
+    {
+      "key": "knight",
+      "preparation": 0.2,
+      "recovery": 0.42,
+      "travel": 0.65,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.48
+      ]
+    },
+    {
+      "key": "martial_hero",
+      "preparation": 0.12,
+      "recovery": 0.42,
+      "travel": 0.7,
+      "clips": [
+        "attack1",
+        "attack2",
+        "attack1"
+      ],
+      "durations": [
+        0.25,
+        0.26,
+        0.3
+      ]
+    },
+    {
+      "key": "fantasy_warrior",
+      "preparation": 0.18,
+      "recovery": 0.4,
+      "travel": 0,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.38
+      ]
+    },
+    {
+      "key": "medieval_king",
+      "preparation": 0.32,
+      "recovery": 0.62,
+      "travel": 0.4,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.6
+      ]
+    },
+    {
+      "key": "evil_wizard",
+      "preparation": 0.3,
+      "recovery": 0.48,
+      "travel": 0,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.56
+      ]
+    },
+    {
+      "key": "warrior",
+      "preparation": 0.22,
+      "recovery": 0.44,
+      "travel": 0.75,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.46
+      ]
+    },
+    {
+      "key": "adventurer",
+      "preparation": 0.18,
+      "recovery": 0.4,
+      "travel": 1.8,
+      "clips": [
+        "attack1",
+        "attack2"
+      ],
+      "durations": [
+        0.25,
+        0.36
+      ]
+    },
+    {
+      "key": "bringer_of_death",
+      "preparation": 0.3,
+      "recovery": 0.6,
+      "travel": 0.45,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.66
+      ]
+    },
+    {
+      "key": "huntress",
+      "preparation": 0.23,
+      "recovery": 0.43,
+      "travel": 0,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.48
+      ]
+    },
+    {
+      "key": "samurai",
+      "preparation": 0.25,
+      "recovery": 0.48,
+      "travel": 0,
+      "clips": [
+        "attack2"
+      ],
+      "durations": [
+        0.32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# Unity generates these from Assets/, Packages/ and ProjectSettings/. They are
+# large (Library alone is 3.7 GB here) and machine-specific: a fresh clone
+# rebuilds them on first open. Everything that actually defines the project is
+# the ~12 MB that is left.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Never commit an iOS/Android export from here — the iOS one is ~1.9 GB with a
+# single 754 MB file, well past GitHub's 100 MB limit.
+/iOSBuild/
+/AndroidBuild/
+
+# Local scratch
+/_backup_*/
+/_backup_meta_bak/
+
+# IDE / tooling
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+/Assets/Plugins/Editor/JetBrains*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# Buraya indirilen karakter paketlerinin zipleri. Tilde soneki Unity'nin de
+# klasoru gormesini engelliyor.
+_packs~/

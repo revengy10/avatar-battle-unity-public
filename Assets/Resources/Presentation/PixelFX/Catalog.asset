@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb2980d20e2844b10aa2d800fe25e6d3, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Assembly-CSharp::PixelEffectCatalog
+  clips:
+  - {fileID: 11400000, guid: eeb12856524aa4b87b7bd50916a5fbbc, type: 2}
+  - {fileID: 11400000, guid: fbf586f9b0e964fb7a8e8253dd2ec8a4, type: 2}
+  - {fileID: 11400000, guid: a27ba44cba4034e1b9b0df8ef04147e0, type: 2}
+  - {fileID: 11400000, guid: 6e9164731b031466d8063f2adfc27fd4, type: 2}
+  - {fileID: 11400000, guid: 08bc5be65e1db414c84bdc0f27f36828, type: 2}
+  - {fileID: 11400000, guid: 1786b140d84d14148b4a1255a023cbc1, type: 2}
+  - {fileID: 11400000, guid: bd4cb31bbe226402e9a9d2b8e9950a04, type: 2}
+  - {fileID: 11400000, guid: dae974044c73c4d1d90bc2b980f8b240, type: 2}
+  - {fileID: 11400000, guid: 65b510ba9ca7a41f59b212664cf05e4a, type: 2}
+  - {fileID: 11400000, guid: 9089404e77a654dce87287e9e826ab62, type: 2}
+  - {fileID: 11400000, guid: 5e05896cf029d42b2b08e4d053e2b465, type: 2}
+  - {fileID: 11400000, guid: af978e99793fa467fa728e881563be00, type: 2}
+  - {fileID: 11400000, guid: 85d1c2c8775574bc4b75707a024dc4e1, type: 2}
+  - {fileID: 11400000, guid: 5d26b4fa73b99463ea98d9469c0ad3bc, type: 2}
+  - {fileID: 11400000, guid: 407701157e55c4169b6374bee3e3e057, type: 2}
+  - {fileID: 11400000, guid: 17556f9b9b4064f86a52ea6b5b9a44ea, type: 2}
+  - {fileID: 11400000, guid: f55d9abf5467b4586b7e6d61194a7933, type: 2}
+  - {fileID: 11400000, guid: 1feb3b154bf8844018c0e3de8843b8c0, type: 2}
+  - {fileID: 11400000, guid: cf77cb1d4dbe647fc822069b21c05676, type: 2}
+  - {fileID: 11400000, guid: 8f131734e6a15449d917d277e6ea2ef0, type: 2}
+  - {fileID: 11400000, guid: 9e01ed923da324c51ab94a685927920e, type: 2}
+  - {fileID: 11400000, guid: e30024c08f1be480f874db054a0586f8, type: 2}
+  - {fileID: 11400000, guid: 522c97bc6cfea478ba3aea46018bae82, type: 2}
+  - {fileID: 11400000, guid: d91f46250db5c42129f9726f64145495, type: 2}
+  - {fileID: 11400000, guid: 749e09e0755114d48ab4e7a4aeae8c0e, type: 2}
+  - {fileID: 11400000, guid: a2c0cfc94871343eeb491ed316dc9b61, type: 2}
+  - {fileID: 11400000, guid: a95b9d0d28d3e4281bde3db610a6527f, type: 2}
+  - {fileID: 11400000, guid: 71eba2ba08c514d5da9f03361b6e9db1, type: 2}
+  - {fileID: 11400000, guid: 5fda564914f54490baf8c5416e2d0db1, type: 2}
+  - {fileID: 11400000, guid: db38f4a6f025d43d5859264fc963d8f6, type: 2}
+  - {fileID: 11400000, guid: c8b38f3d54f364418bde9fdc2040f048, type: 2}
+  playerPrefab: {fileID: 3361230520482846244, guid: 9c56a5265784845558888b8854ee9ee8, type: 3}
